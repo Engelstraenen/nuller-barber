@@ -1,0 +1,24 @@
+.subpage{padding-top:var(--nav)}
+.subpage .nav-cta{margin-left:auto}
+.subpage .links{margin-left:auto}
+.btn.line{border-color:var(--ink);color:var(--ink)}
+.shero{padding:clamp(40px,6vw,90px) 0 clamp(50px,7vw,100px)}
+.shero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.meta{list-style:none;display:flex;gap:2rem;padding:0;margin:0 0 1.6rem}
+.meta li{font-size:1rem;color:var(--ink-2)}
+.meta b{font:800 3rem/1 var(--disp);color:var(--ink);margin-right:.2rem}
+.sfig{margin:0;border-radius:16px;overflow:hidden;background:var(--stone);aspect-ratio:4/5}
+.sfig img{width:100%;height:100%;object-fit:cover}
+.sblk{padding:clamp(50px,7vw,100px) var(--pad)}
+.ssteps{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.ssteps li{border-top:3px solid var(--acc);padding-top:1rem}
+.ssteps b{color:var(--acc);font:800 1rem var(--disp);letter-spacing:.1em}
+.ssteps strong{display:block;font:800 1.7rem/1 var(--disp);text-transform:uppercase;margin:.4rem 0 .5rem}
+.ssteps span{color:var(--ink-2)}
+.srel{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,60px);align-items:center;padding:0 var(--pad) clamp(60px,8vw,110px)}
+.scare{padding-left:1.1rem;color:var(--ink-2)}.scare li{margin:.5rem 0}
+.legal-page{max-width:820px;padding-top:clamp(60px,8vw,110px)}
+.scare-blk{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:end}.snext{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin:1.6rem 0 1rem;padding:1.1rem 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);text-decoration:none;color:inherit;min-height:44px}.snext small{font:600 .875rem var(--text);letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}.snext b{font:800 clamp(1.6rem,3vw,2.4rem)/1 var(--disp);text-transform:uppercase;transition:transform .25s}.snext:hover b,.snext:focus-visible b{transform:translateX(6px)}
+@media (max-width:1180px){.subpage .links{display:none}}
+@media (max-width:860px){.shero-grid,.srel,.scare-blk{grid-template-columns:1fr}.ssteps{grid-template-columns:1fr 1fr}.subpage .nav-cta{display:inline-flex;font-size:.875rem;padding:0 .9rem}}
+@media (max-width:520px){.ssteps{grid-template-columns:1fr}}
